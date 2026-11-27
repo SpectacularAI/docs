@@ -1,25 +1,27 @@
-
-
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" data-content_root="../">
+<html class="writer-html5" lang="en">
 <head>
-  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RealSense &mdash; spectacularAI  documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=19f00094" />
       <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=a5c4661c" />
       <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=3a41478c" />
 
   
     <link rel="shortcut icon" href="https://www.spectacularai.com/favicon/favicon.ico"/>
-      <script src="../_static/jquery.js?v=5d32c60e"></script>
-      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
-      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="../_static/tabs.js?v=3030b3cb"></script>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js?v=b3ba4146"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=4825356b"></script>
+        <script src="../_static/tabs.js?v=3030b3cb"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -95,7 +97,7 @@
             <li class="breadcrumb-item"><a href="../wrappers.html">Wrappers</a></li>
         <li class="breadcrumb-item active">RealSense</li>
     <li class="wy-breadcrumbs-aside version">
-        v1.54
+        v1.55
     </li>
     </ul>
 
@@ -105,12 +107,12 @@
            <div itemprop="articleBody">
              
   <section id="realsense">
-<h1>RealSense<a class="headerlink" href="#realsense" title="Link to this heading"></a></h1>
+<h1>RealSense<a class="headerlink" href="#realsense" title="Permalink to this heading"></a></h1>
 <p>Spectacular AI C++ plugin for Intel
 <a class="reference external" href="https://www.intelrealsense.com/depth-camera-d455/">RealSense D455</a>
 and <a class="reference external" href="https://www.intelrealsense.com/depth-camera-d435i/">D435i</a> cameras (note: D435 without the “i” does <em>not</em> work).</p>
 <section id="quick-start">
-<h2>Quick start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h2>
+<h2>Quick start<a class="headerlink" href="#quick-start" title="Permalink to this heading"></a></h2>
 <video width="100%" muted loop autoplay>
     <source src="https://spectacularai.github.io/docs/video/preview-realsense.mp4" type="video/mp4">
     Your browser does not support the video tag.
@@ -149,7 +151,7 @@ and <a class="reference external" href="https://www.intelrealsense.com/depth-cam
 </div></div>
 </section>
 <section id="recording-data">
-<h2>Recording data<a class="headerlink" href="#recording-data" title="Link to this heading"></a></h2>
+<h2>Recording data<a class="headerlink" href="#recording-data" title="Permalink to this heading"></a></h2>
 <p>RealSense data can be recorded using the <code class="docutils literal notranslate"><span class="pre">sai-record-realsense</span></code> tool included in the SDK package (in the <code class="docutils literal notranslate"><span class="pre">bin</span></code> directory).
 First, connect a RealSense device over USB 3.0, then run (add <code class="docutils literal notranslate"><span class="pre">.exe</span></code> on Windows):</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">./</span><span class="n">sai</span><span class="o">-</span><span class="n">record</span><span class="o">-</span><span class="n">realsense</span> <span class="c1"># Record with visualization, requires pip install spectacularAI[full]</span>
@@ -162,7 +164,7 @@ First, connect a RealSense device over USB 3.0, then run (add <code class="docut
 which allows customizing the recording tool, if necessary.</p>
 </section>
 <section id="using-as-a-library">
-<h2>Using as a library<a class="headerlink" href="#using-as-a-library" title="Link to this heading"></a></h2>
+<h2>Using as a library<a class="headerlink" href="#using-as-a-library" title="Permalink to this heading"></a></h2>
 <p>The following commands should be run in the folder where you have unpacked the SDK release package <a class="reference external" href="https://github.com/SpectacularAI/sdk/releases/download/v1.53.2/spectacularAI_realsensePlugin_cpp_non-commercial_1.53.2.tar.gz">spectacularAI_realsensePlugin_cpp_non-commercial</a>.</p>
 <div class="sphinx-tabs docutils container">
 <div aria-label="Tabbed content" class="closeable" role="tablist"><button aria-controls="panel-1-TGludXg=" aria-selected="true" class="sphinx-tabs-tab group-tab" id="tab-1-TGludXg=" name="TGludXg=" role="tab" tabindex="0">Linux</button><button aria-controls="panel-1-V2luZG93cw==" aria-selected="false" class="sphinx-tabs-tab group-tab" id="tab-1-V2luZG93cw==" name="V2luZG93cw==" role="tab" tabindex="-1">Windows</button></div><div aria-labelledby="tab-1-TGludXg=" class="sphinx-tabs-panel group-tab" id="panel-1-TGludXg=" name="TGludXg=" role="tabpanel" tabindex="0"><ol class="arabic">
@@ -188,7 +190,7 @@ which allows customizing the recording tool, if necessary.</p>
 <span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="n">IntelRealSense</span><span class="o">/</span><span class="n">librealsense</span>
 <span class="n">mkdir</span> <span class="n">librealsense</span><span class="o">/</span><span class="n">target</span>
 <span class="n">cd</span> <span class="n">librealsense</span><span class="o">/</span><span class="n">target</span>
-<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">&quot;Visual Studio 16 2019&quot;</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DCMAKE_INSTALL_PREFIX</span><span class="o">=./</span><span class="n">install</span> <span class="o">-</span><span class="n">DBUILD_EXAMPLES</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DBUILD_GRAPHICAL_EXAMPLES</span><span class="o">=</span><span class="n">OFF</span> <span class="o">..</span>
+<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">"Visual Studio 16 2019"</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DCMAKE_INSTALL_PREFIX</span><span class="o">=./</span><span class="n">install</span> <span class="o">-</span><span class="n">DBUILD_EXAMPLES</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DBUILD_GRAPHICAL_EXAMPLES</span><span class="o">=</span><span class="n">OFF</span> <span class="o">..</span>
 <span class="n">cmake</span> <span class="o">--</span><span class="n">build</span> <span class="o">.</span> <span class="o">--</span><span class="n">config</span> <span class="n">Release</span> <span class="o">--</span><span class="n">target</span> <span class="n">install</span>
 <span class="n">cd</span> <span class="o">../..</span>
 </pre></div>
@@ -197,7 +199,7 @@ which allows customizing the recording tool, if necessary.</p>
 <li><p>Now you are all set to use the VIO plugin. Let’s compile the example to see it works:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">mkdir</span> <span class="n">target</span>
 <span class="n">cd</span> <span class="n">target</span>
-<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">&quot;Visual Studio 16 2019&quot;</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DBUILD_MAPPER</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DspectacularAI_realsensePlugin_DIR</span><span class="o">=../</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">spectacularAI</span> <span class="o">-</span><span class="n">Drealsense2_DIR</span><span class="o">=./</span><span class="n">librealsense</span><span class="o">/</span><span class="n">target</span><span class="o">/</span><span class="n">install</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">realsense2</span> <span class="o">..</span>
+<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">"Visual Studio 16 2019"</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DBUILD_MAPPER</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DspectacularAI_realsensePlugin_DIR</span><span class="o">=../</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">spectacularAI</span> <span class="o">-</span><span class="n">Drealsense2_DIR</span><span class="o">=./</span><span class="n">librealsense</span><span class="o">/</span><span class="n">target</span><span class="o">/</span><span class="n">install</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">realsense2</span> <span class="o">..</span>
 <span class="n">cmake</span> <span class="o">--</span><span class="n">build</span> <span class="o">.</span> <span class="o">--</span><span class="n">config</span> <span class="n">Release</span> <span class="o">--</span> <span class="o">-</span><span class="n">m</span>
 </pre></div>
 </div>
@@ -209,13 +211,13 @@ which allows customizing the recording tool, if necessary.</p>
 </li>
 </ol>
 <p>Example output:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s2">&quot;orientation&quot;</span><span class="p">:{</span><span class="s2">&quot;w&quot;</span><span class="p">:</span><span class="mf">0.7068698348716513</span><span class="p">,</span><span class="s2">&quot;x&quot;</span><span class="p">:</span><span class="mf">0.02283470213352065</span><span class="p">,</span><span class="s2">&quot;y&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">0.011350438374188287</span><span class="p">,</span><span class="s2">&quot;z&quot;</span><span class="p">:</span><span class="mf">0.7068838521820336</span><span class="p">},</span><span class="s2">&quot;position&quot;</span><span class="p">:{</span><span class="s2">&quot;x&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">0.016812673347013137</span><span class="p">,</span><span class="s2">&quot;y&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">0.0231306465130168</span><span class="p">,</span><span class="s2">&quot;z&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">0.0013136235444364183</span><span class="p">},</span><span class="s2">&quot;time&quot;</span><span class="p">:</span><span class="mf">61088.131537828</span><span class="p">,</span><span class="s2">&quot;velocity&quot;</span><span class="p">:{</span><span class="s2">&quot;x&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">3.936320861854323e-06</span><span class="p">,</span><span class="s2">&quot;y&quot;</span><span class="p">:</span><span class="o">-</span><span class="mf">1.8569468854259723e-06</span><span class="p">,</span><span class="s2">&quot;z&quot;</span><span class="p">:</span><span class="mf">0.00031940298071614516</span><span class="p">}}</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="s2">"orientation"</span><span class="p">:{</span><span class="s2">"w"</span><span class="p">:</span><span class="mf">0.7068698348716513</span><span class="p">,</span><span class="s2">"x"</span><span class="p">:</span><span class="mf">0.02283470213352065</span><span class="p">,</span><span class="s2">"y"</span><span class="p">:</span><span class="o">-</span><span class="mf">0.011350438374188287</span><span class="p">,</span><span class="s2">"z"</span><span class="p">:</span><span class="mf">0.7068838521820336</span><span class="p">},</span><span class="s2">"position"</span><span class="p">:{</span><span class="s2">"x"</span><span class="p">:</span><span class="o">-</span><span class="mf">0.016812673347013137</span><span class="p">,</span><span class="s2">"y"</span><span class="p">:</span><span class="o">-</span><span class="mf">0.0231306465130168</span><span class="p">,</span><span class="s2">"z"</span><span class="p">:</span><span class="o">-</span><span class="mf">0.0013136235444364183</span><span class="p">},</span><span class="s2">"time"</span><span class="p">:</span><span class="mf">61088.131537828</span><span class="p">,</span><span class="s2">"velocity"</span><span class="p">:{</span><span class="s2">"x"</span><span class="p">:</span><span class="o">-</span><span class="mf">3.936320861854323e-06</span><span class="p">,</span><span class="s2">"y"</span><span class="p">:</span><span class="o">-</span><span class="mf">1.8569468854259723e-06</span><span class="p">,</span><span class="s2">"z"</span><span class="p">:</span><span class="mf">0.00031940298071614516</span><span class="p">}}</span>
 </pre></div>
 </div>
 </div></div>
 </section>
 <section id="examples">
-<h2>Examples<a class="headerlink" href="#examples" title="Link to this heading"></a></h2>
+<h2>Examples<a class="headerlink" href="#examples" title="Permalink to this heading"></a></h2>
 <p>The following instructions show how to compile and run the <a class="reference external" href="https://github.com/SpectacularAI/sdk-examples/tree/main/cpp/realsense">Spectacular AI RealSense SDK examples</a>.</p>
 <blockquote>
 <div><ol class="arabic">
@@ -240,17 +242,17 @@ which allows customizing the recording tool, if necessary.</p>
 </div><div aria-labelledby="tab-2-V2luZG93cw==" class="sphinx-tabs-panel group-tab" hidden="true" id="panel-2-V2luZG93cw==" name="V2luZG93cw==" role="tabpanel" tabindex="0"><p>Build examples using CMake. In Git Bash:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">mkdir</span> <span class="n">target</span>
 <span class="n">cd</span> <span class="n">target</span>
-<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">&quot;Visual Studio 16 2019&quot;</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DBUILD_MAPPER</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DspectacularAI_realsensePlugin_DIR</span><span class="o">=&lt;</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">spectacularAI_realsensePlugin</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">spectacularAI</span><span class="o">/&gt;</span> <span class="o">-</span><span class="n">Drealsense2_DIR</span><span class="o">=&lt;</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">librealsense</span><span class="o">/</span><span class="n">target</span><span class="o">/</span><span class="n">install</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">realsense2</span><span class="o">&gt;</span> <span class="o">..</span>
+<span class="n">cmake</span> <span class="o">-</span><span class="n">G</span> <span class="s2">"Visual Studio 16 2019"</span> <span class="o">-</span><span class="n">A</span> <span class="n">x64</span> <span class="o">-</span><span class="n">DBUILD_MAPPER</span><span class="o">=</span><span class="n">OFF</span> <span class="o">-</span><span class="n">DspectacularAI_realsensePlugin_DIR</span><span class="o">=&lt;</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">spectacularAI_realsensePlugin</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">spectacularAI</span><span class="o">/&gt;</span> <span class="o">-</span><span class="n">Drealsense2_DIR</span><span class="o">=&lt;</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">librealsense</span><span class="o">/</span><span class="n">target</span><span class="o">/</span><span class="n">install</span><span class="o">/</span><span class="n">lib</span><span class="o">/</span><span class="n">cmake</span><span class="o">/</span><span class="n">realsense2</span><span class="o">&gt;</span> <span class="o">..</span>
 <span class="n">cmake</span> <span class="o">--</span><span class="n">build</span> <span class="o">.</span> <span class="o">--</span><span class="n">config</span> <span class="n">Release</span> <span class="o">--</span> <span class="o">-</span><span class="n">m</span>
 </pre></div>
 </div>
 </div></div>
 </section>
 <section id="api-reference">
-<h2>API Reference<a class="headerlink" href="#api-reference" title="Link to this heading"></a></h2>
+<h2>API Reference<a class="headerlink" href="#api-reference" title="Permalink to this heading"></a></h2>
 <p>The classes specific to the RealSense plugin are documented below. For the main output classes, refer to the C++ documentation in <a class="reference internal" href="../core.html#core-sdk"><span class="std std-ref">Core SDK</span></a>.</p>
 <section id="configuration">
-<h3>Configuration<a class="headerlink" href="#configuration" title="Link to this heading"></a></h3>
+<h3>Configuration<a class="headerlink" href="#configuration" title="Permalink to this heading"></a></h3>
 <p>Defined in <code class="docutils literal notranslate"><span class="pre">#include</span> <span class="pre">&lt;spectacularAI/realsense/configuration.hpp&gt;</span></code></p>
 <dl class="cpp type">
 <dt class="sig sig-object cpp" id="_CPPv413spectacularAI">
@@ -344,11 +346,11 @@ which allows customizing the recording tool, if necessary.</p>
 
 </section>
 <section id="pipeline">
-<h3>Pipeline<a class="headerlink" href="#pipeline" title="Link to this heading"></a></h3>
+<h3>Pipeline<a class="headerlink" href="#pipeline" title="Permalink to this heading"></a></h3>
 <p>Defined in <code class="docutils literal notranslate"><span class="pre">#include</span> <span class="pre">&lt;spectacularAI/realsense/pipeline.hpp&gt;</span></code></p>
 <dl class="cpp type">
 <dt class="sig sig-object cpp" id="_CPPv43rs2">
-<span id="_CPPv33rs2"></span><span id="_CPPv23rs2"></span><span id="rs2"></span><span class="target" id="namespacers2"></span><span class="k"><span class="pre">namespace</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rs2</span></span></span><a class="headerlink" href="#_CPPv43rs2" title="Link to this definition"></a><br /></dt>
+<span id="_CPPv33rs2"></span><span id="_CPPv23rs2"></span><span id="rs2"></span><span class="target" id="namespacers2"></span><span class="k"><span class="pre">namespace</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rs2</span></span></span><a class="headerlink" href="#_CPPv43rs2" title="Permalink to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp type">
@@ -421,7 +423,7 @@ which allows customizing the recording tool, if necessary.</p>
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-private-members">Private Members</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N13spectacularAI8rsPlugin8Pipeline5pimplE">
-<span id="_CPPv3N13spectacularAI8rsPlugin8Pipeline5pimplE"></span><span id="_CPPv2N13spectacularAI8rsPlugin8Pipeline5pimplE"></span><span id="spectacularAI::rsPlugin::Pipeline::pimpl__std::unique_ptr:impl:"></span><span class="target" id="classspectacularAI_1_1rsPlugin_1_1Pipeline_1a660fcfd5ff018dae79a4b8f1249427a5"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unique_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">impl</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pimpl</span></span></span><a class="headerlink" href="#_CPPv4N13spectacularAI8rsPlugin8Pipeline5pimplE" title="Link to this definition"></a><br /></dt>
+<span id="_CPPv3N13spectacularAI8rsPlugin8Pipeline5pimplE"></span><span id="_CPPv2N13spectacularAI8rsPlugin8Pipeline5pimplE"></span><span id="spectacularAI::rsPlugin::Pipeline::pimpl__std::unique_ptr:impl:"></span><span class="target" id="classspectacularAI_1_1rsPlugin_1_1Pipeline_1a660fcfd5ff018dae79a4b8f1249427a5"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unique_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">impl</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pimpl</span></span></span><a class="headerlink" href="#_CPPv4N13spectacularAI8rsPlugin8Pipeline5pimplE" title="Permalink to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>
@@ -433,7 +435,7 @@ which allows customizing the recording tool, if necessary.</p>
 
 </section>
 <section id="session">
-<h3>Session<a class="headerlink" href="#session" title="Link to this heading"></a></h3>
+<h3>Session<a class="headerlink" href="#session" title="Permalink to this heading"></a></h3>
 <p>Defined in <code class="docutils literal notranslate"><span class="pre">#include</span> <span class="pre">&lt;spectacularAI/realsense/session.hpp&gt;</span></code></p>
 <dl class="cpp type">
 <dt class="sig sig-object cpp">
